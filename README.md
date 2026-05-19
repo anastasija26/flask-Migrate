@@ -93,16 +93,16 @@ pip install -r requirements.txt
 
 ## Структура проекта
 
-'''
+```text
 flask-blog-jinja2/
-├── app.py                   # Flask-приложение с моделью Notes и БД
-├── requirements.txt         # Зависимости: Flask, Flask-SQLAlchemy, Flask-Migrate
-├── README.md               # Данный файл
+├── app.py              # Flask-приложение с моделью Notes и базой данных
+├── requirements.txt    # Зависимости: Flask, Flask-SQLAlchemy, Flask-Migrate
+├── README.md           # Этот файл
 ├── templates/
-│   ├── index.html          # Базовый шаблон (layout)
-│   ├── blog.html           # Главная страница (таблица прогресса)
-│   └── notes.html          # Страница "Дневник программиста" (форма + записи)
+│   ├── index.html      # Базовый шаблон (макет)
+│   ├── blog.html       # Главная страница (таблица прогресса)
+│   └── notes.html      # Страница «Дневник программиста» (форма + записи)
 └── static/
-    ├── style.css           # Стили приложения
-    └── avatar.jpg          # Фото профиля
-'''
+    ├── style.css       # Стили приложения
+    └── avatar.jpg      # Фото профиля
+```
