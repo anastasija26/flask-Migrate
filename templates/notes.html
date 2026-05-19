@@ -1,0 +1,45 @@
+{% extends "index.html" %}
+{% block title %}Дневник программиста{% endblock %}
+{% block content %}
+<section class="card">
+    <h1>Дневник программиста</h1>
+
+    <form method="POST" class="note-form">
+        <div>
+            <label for="title">Заголовок записи:</label><br>
+            <input type="text" id="title" name="title" required>
+        </div>
+
+        <div style="margin-top:8px;">
+            <label for="subtitle">Подзаголовок:</label><br>
+            <input type="text" id="subtitle" name="subtitle">
+        </div>
+
+        <div style="margin-top:8px;">
+            <label for="text">Текст записи:</label><br>
+            <textarea id="text" name="text" rows="5" required></textarea>
+        </div>
+
+        <div style="margin-top:10px;">
+            <button type="submit">Добавить запись</button>
+        </div>
+    </form>
+
+    <section class="notes-list" style="margin-top:18px;">
+        <h2>Записи ({{ notes|length }})</h2>
+        {% if notes %}
+            {% for note in notes %}
+                <article class="card note-card">
+                    <h3>{{ note.title }}</h3>
+                    {% if note.subtitle %}
+                        <h4>{{ note.subtitle }}</h4>
+                    {% endif %}
+                    <p>{{ note.text }}</p>
+                </article>
+            {% endfor %}
+        {% else %}
+            <p>Нет записей. Добавьте первую!</p>
+        {% endif %}
+    </section>
+</section>
+{% endblock %}

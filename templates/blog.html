@@ -1,0 +1,84 @@
+{% extends "index.html" %}
+{% block title %}Главная — Достижения{% endblock %}
+{% block content %}
+<section id="intro" class="card">
+    <h1><i>Привет! Я изучаю Flask</i></h1>
+
+    <figure class="profile">
+        <img src="{{ url_for('static', filename='avatar.jpg') }}" alt="Моё фото">
+        <figcaption>Мой профиль</figcaption>
+    </figure>
+
+    <p>Я осваиваю Flask, HTML и CSS, создаю простые веб-приложения.</p>
+
+    <section id="skills" class="card">
+        <h2>Мои навыки</h2>
+
+        <article>
+            <h3>Backend</h3>
+            <p>Работаю с Python и Flask, создаю маршруты и подключаю шаблоны.</p>
+            <blockquote>Flask помогает быстро собрать понятное веб-приложение.</blockquote>
+        </article>
+
+        <article>
+            <h3>Frontend</h3>
+            <p>Использую HTML5 и CSS3 для оформления страниц и расположения элементов.</p>
+            <ul>
+                <li>HTML-теги</li>
+                <li>Стилизация текста</li>
+                <li>Работа с блоками</li>
+            </ul>
+        </article>
+    </section>
+</section>
+
+<section id="achievements" class="card">
+    <h2>Таблица прогресса</h2>
+
+    <table>
+        <tr>
+            <th>Название темы дисциплины</th>
+            <th>Тема 1. Основы Flask</th>
+            <th>Тема 2. HTML &amp; CSS</th>
+            <th>Тема 3. Шаблоны и формы Flask</th>
+            <th>Тема 4 . Основы Flask-SQLAlchemy. Работа с базами данных в Flask</th>
+            <th>&nbsp;</th>
+            <th>&nbsp;</th>
+            <th>&nbsp;</th>
+        </tr>
+
+        <tr>
+            <td>Процент выполнения темы</td>
+            <td>90%</td>
+            <td>90%</td>
+            <td>90%</td>
+            <td>90%</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+
+        <tr>
+            <td>Процент выполнения домашнего задания</td>
+            <td>95%</td>
+            <td>95%</td>
+            <td>95%</td>
+            <td>90%</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+
+        <tr>
+            <td>Комментарии к теме</td>
+            <td>Flask освоен</td>
+            <td>Верстка готова</td>
+            <td>Jinja2 работает</td>
+            <td>Освоена работа с базой данных в Flask с использованием Flask-SQLAlchemy и Flask-Migrate</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </table>
+</section>
+{% endblock %}
